@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.vscode/
+data/books/*.pdf
+data/vector_store/
+data/generated_images/*
+data/generated_prompts/*
+!.gitkeep
