@@ -72,7 +72,7 @@ class Ingestor:
             if index > 0:
                 chunk.metadata["previous_chunk"] = index - 1
 
-            if index < len(chunks):
+            if index < len(chunks) - 1:
                 chunk.metadata["next_chunk"] = index + 1
 
             #Since PyPDFLoader uses zero-based numbering for pages
