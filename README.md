@@ -6,7 +6,7 @@
 
 SceneLens explores how Large Language Models (LLMs) and Retrieval-Augmented Generation can help readers visualise scenes from literary works.
 
-When reading a novel, understanding a particular scene may require information scattered across different chapters. SceneLens addresses this by retrieving relevant passages from an indexed book and combining them with a reader-selected passage to generate a structured interpretation of the scene.
+When reading a novel, readers may encounter unfamiliar objects, settings or descriptions that make it difficult to visualise a particular scene. Additionally, relevant details about a scene may be scattered across different chapters. SceneLens addresses these challenges by retrieving relevant passages from an indexed book and combining them with a reader-selected passage to generate a structured interpretation of the scene.
 
 The reconstructed scene is then used to create a prompt for AI image generation.
 
@@ -127,8 +127,6 @@ CLOUDFLARE_API_TOKEN=your_api_token
 IMAGE_MODEL=@cf/black-forest-labs/flux-1-schnell
 ```
 
-Replace the placeholders with your actual credentials. Never commit your `.env` file to GitHub.
-
 ## Running SceneLens
 
 SceneLens currently has two program entry points.
@@ -186,9 +184,8 @@ Scenelens/
 
 - The application currently supports PDF books.
 - Retrieval is based on semantic similarity and may return irrelevant or incomplete context.
-- Scene reconstruction may omit details or introduce inaccurate interpretations.
 - Generated images may not fully reflect the original literary descriptions.
-- Image generation and LLM inference introduce additional processing time.
+- LLM inference introduces additional processing time.
 
 ## Future Improvements
 
