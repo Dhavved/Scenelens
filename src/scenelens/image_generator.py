@@ -28,6 +28,8 @@ def generate_image(prompt: str) -> Path | None:
     }
 
     response = requests.post(url, headers=headers, json=payload, timeout=120)
+    print("Status code:", response.status_code)
+    print("Response body:", response.text[:1000])
     response.raise_for_status() # checks whether an HTTP request succeeded or failed, usually client (400-499) & server (500-599) errors
     data = response.json()
 

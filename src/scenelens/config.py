@@ -3,7 +3,7 @@ from pathlib import Path
 from dotenv import load_dotenv
 
 
-ROOT_DIR = Path(__file__).resolve().parent.parent.parent #explain
+ROOT_DIR = Path(__file__).resolve().parent.parent.parent #Gets the root directory
 DATA_DIR = ROOT_DIR / "data"
 
 load_dotenv(ROOT_DIR / ".env")

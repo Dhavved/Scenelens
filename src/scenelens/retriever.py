@@ -15,8 +15,7 @@ def get_vectorstore():
         persist_directory=str(CHROMA_DIR),
     )
 
-def retrieve_context(query: str, k: int = 6):
-
+def retrieve_context(query: str, k: int = 6): 
     vector_store = get_vectorstore()
     documents = vector_store.similarity_search(query, k=k)
     print(f"Retrieved {len(documents)} relevant chunks")
