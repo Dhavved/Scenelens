@@ -189,7 +189,7 @@ Scenelens/
 
 ## Future Improvements
 
-Future development will focus on improving the reliability and performance of SceneLens.
+Future development will focus on improving the reliability and performance of Scenelens.
 
 Planned improvements include:
 
